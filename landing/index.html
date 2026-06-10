@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>دروب Droob — النقل الذكي في الأردن</title>
+  <meta name="description" content="دروب — تطبيق النقل الذكي في الأردن. باص، سرفيس، باص سريع. خطط رحلتك في عمّان بسهولة.">
+  <meta property="og:title" content="دروب — النقل الذكي في الأردن">
+  <meta property="og:description" content="تطبيق دروب للنقل الذكي — باص، سرفيس، باص سريع في عمّان">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://droob-jo.com">
+  <style>
+    :root {
+      --bg: #0B0F1A; --surface: #111827; --surface2: #1A2235;
+      --text: #F0F4FF; --secondary: #8899BB; --muted: #445577;
+      --accent: #3BB0FF; --accent2: #00E5A0; --warn: #FF8C42;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background: var(--bg); color: var(--text);
+      min-height: 100vh; display: flex; flex-direction: column;
+    }
+    .hero {
+      flex: 1; display: flex; flex-direction: column; align-items: center;
+      justify-content: center; text-align: center; padding: 40px 20px;
+    }
+    .logo {
+      width: 100px; height: 100px; border-radius: 24px;
+      background: linear-gradient(135deg, #1A4F8A, #3BB0FF);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 44px; margin-bottom: 24px; box-shadow: 0 8px 32px rgba(59,176,255,0.3);
+    }
+    h1 { font-size: 40px; margin-bottom: 8px; }
+    h2 { font-size: 18px; color: var(--secondary); font-weight: 400; margin-bottom: 32px; }
+    .badges { display: flex; gap: 16px; flex-wrap: wrap; justify-content: center; margin-bottom: 40px; }
+    .badge-btn {
+      display: inline-flex; align-items: center; gap: 10px;
+      padding: 14px 28px; border-radius: 14px;
+      background: var(--surface); border: 1px solid rgba(255,255,255,0.1);
+      color: var(--text); text-decoration: none; font-size: 16px;
+      font-weight: 600; transition: all 0.2s;
+    }
+    .badge-btn:hover { border-color: var(--accent); background: rgba(59,176,255,0.08); transform: translateY(-2px); }
+    .badge-btn img { width: 28px; height: 28px; }
+    .badge-btn.primary {
+      background: linear-gradient(135deg, #1A4F8A, #3BB0FF);
+      border-color: #3BB0FF; color: white;
+    }
+    .badge-btn.primary:hover { background: linear-gradient(135deg, #1560A8, #2A9EE8; border-color: #2A9EE8; }
+    .badge-btn .apk-icon { font-size: 22px; }
+    .download-info {
+      font-size: 12px; color: var(--muted); margin-top: 8px; margin-bottom: 24px;
+    }
+    .features {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      gap: 16px; max-width: 600px; width: 100%;
+    }
+    .feature {
+      padding: 16px; border-radius: 12px; background: var(--surface);
+      border: 1px solid rgba(255,255,255,0.07); text-align: center;
+      transition: all 0.2s;
+    }
+    .feature:hover { border-color: var(--accent); background: var(--surface2); }
+    .feature .icon { font-size: 28px; margin-bottom: 8px; }
+    .feature .label { font-size: 13px; color: var(--secondary); }
+    .stats {
+      display: flex; gap: 32px; margin-top: 32px; flex-wrap: wrap; justify-content: center;
+    }
+    .stat { text-align: center; }
+    .stat-value { font-size: 28px; font-weight: 700; color: var(--accent); }
+    .stat-label { font-size: 12px; color: var(--muted); margin-top: 4px; }
+    footer {
+      text-align: center; padding: 24px; font-size: 13px;
+      color: #445577; border-top: 1px solid rgba(255,255,255,0.05);
+    }
+    footer a { color: var(--accent); text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="hero">
+    <div class="logo">🚌</div>
+    <h1>دروب</h1>
+    <h2>النقل الذكي في الأردن — باص، سرفيس، باص سريع</h2>
+
+    <div class="badges">
+      <a href="https://github.com/jadjbara10/droob/releases/download/v1.0.0/droob.apk" class="badge-btn primary">
+        <span class="apk-icon">📰</span>
+        تنزيل APK للأندرويد
+      </a>
+      <a href="https://admin.droob-jo.com" class="badge-btn">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/d/d0/Google_Play_Arrow_logo.svg" alt="">
+        لوحة التحكم
+      </a>
+    </div>
+    <div class="download-info">v1.0.0 — 86 MB — يعمل على أندرويد 6.0 وأحدث</div>
+
+    <div class="features">
+      <div class="feature">
+        <div class="icon">🗺</div>
+        <div class="label">خريطة تفاعلية</div>
+      </div>
+      <div class="feature">
+        <div class="icon">🚏</div>
+        <div class="label">مواعيد الباصات</div>
+      </div>
+      <div class="feature">
+        <div class="icon">🧭</div>
+        <div class="label">تخطيط الرحلات</div>
+      </div>
+      <div class="feature">
+        <div class="icon">���️</div>
+        <div class="label">تنبيهات فورية</div>
+      </div>
+    </div>
+
+    <div class="stats">
+      <div class="stat">
+        <div class="stat-value">262+</div>
+        <div class="stat-label">خط مسار</div>
+      </div>
+      <div class="stat">
+        <div class="stat-value">36K+</div>
+        <div class="stat-label">محطة</div>
+      </div>
+      <div class="stat">
+        <div class="stat-value">4K+</div>
+        <div class="stat-label">جدول</div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    © 2026 Droob — Jordan Transit Navigator &nbsp;|&nbsp;
+    <a href="/privacy">سياسة الخصوصية</a> &nbsp;|&nbsp;
+    <a href="/download">تنزيل التطبيق</a> &nbsp;|&nbsp;
+    <a href="mailto:privacy@droob-jo.com">privacy@droob-jo.com</a>
+  </footer>
+</body>
+</html>
